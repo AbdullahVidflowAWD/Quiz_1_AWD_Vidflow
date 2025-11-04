@@ -58,14 +58,15 @@ export const useAuthStore = create<TAuthStore>((set) => ({
 
   signup: async function (formData: TsignUpFormData) {
     try {
-        console.log(formData);
         
       set({ isSigningUp: true });
       const { data } = await myAxios.post("/auth/signup", formData);
       toast.success(data.data.username, {
         description: data.message,
       });
+      setTimeout(() => {
       window.location.href = "/login";
+      }, 1000);
     } catch (err: unknown) {
       if (axios.isAxiosError(err)) {
         console.log(err);

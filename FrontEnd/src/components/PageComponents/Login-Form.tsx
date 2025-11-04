@@ -40,7 +40,7 @@ export default function LoginForm({
               <span className="sr-only">Acme Inc.</span>
             </a>
             <h1 className="text-xl font-bold text-foreground">
-              Welcome to Intsa
+              Welcome to Vidflow
             </h1>
             <div className="text-center text-sm text-muted-foreground">
               Don&apos;t have an account?{" "}
@@ -95,6 +95,8 @@ export default function LoginForm({
             <Button
               variant="outline"
               type="button"
+              onClick={()=>alert("Not Implemented yet")}
+
               className="w-full flex items-center gap-2 text-foreground hover:bg-accent hover:text-accent-foreground"
             >
               <svg

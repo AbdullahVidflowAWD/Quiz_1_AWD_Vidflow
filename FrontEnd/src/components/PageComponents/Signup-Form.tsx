@@ -122,6 +122,7 @@ export default function SignUpForm({
           <div className="grid gap-4">
             <Button
               variant="outline"
+              onClick={()=>alert("Not Implemented yet")}
               type="button"
               className="text-foreground hover:bg-accent hover:text-accent-foreground flex w-full items-center gap-2"
             >

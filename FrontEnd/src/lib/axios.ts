@@ -18,7 +18,7 @@ myAxios.interceptors.response.use(function (response) {
       
       const currentPath = window.location.pathname;
   
-      const isProtected = ["/login", "/signUp", "/forgot-password"].includes(currentPath);
+      const isProtected = ["/login", "/sign-up", "/forgot-password"].includes(currentPath);
 
       if (!isProtected) {
         
